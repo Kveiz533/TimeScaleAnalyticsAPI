@@ -1,4 +1,4 @@
-﻿using TSA.Application.Contracts.Results.Model;
+﻿using TSA.Application.Contracts.Results.Models;
 using TSA.Domain.ValueObjects;
 
 namespace TSA.Application.Mapping;

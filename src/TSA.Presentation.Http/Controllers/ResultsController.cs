@@ -1,7 +1,7 @@
 ﻿using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
 using TSA.Application.Contracts.Results;
-using TSA.Application.Contracts.Results.Model;
+using TSA.Application.Contracts.Results.Models;
 using TSA.Application.Contracts.Results.Operations;
 using TSA.Presentation.Http.Mapping;
 using TSA.Presentation.Http.Models;

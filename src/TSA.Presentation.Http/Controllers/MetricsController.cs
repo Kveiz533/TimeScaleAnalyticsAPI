@@ -1,7 +1,7 @@
 ﻿using System.Diagnostics;
 using Microsoft.AspNetCore.Mvc;
 using TSA.Application.Contracts.Metrics;
-using TSA.Application.Contracts.Metrics.Model;
+using TSA.Application.Contracts.Metrics.Models;
 using TSA.Application.Contracts.Metrics.Operations;
 using TSA.Presentation.Http.Models;
 
