@@ -3,7 +3,7 @@ using TSA.Domain.ValueObjects.Builders;
 using TSA.Domain.ValueObjects.ResultTypes;
 using Xunit;
 
-namespace MetricBuilderTests;
+namespace TimeScaleAnalyticsTests;
 
 public class MetricBuilderTests
 {
@@ -89,7 +89,6 @@ public class MetricBuilderTests
     {
         // Arrange
         _builder.WithDate("2025-01-01T10-00-00.0000Z");
-        // Пропускаем ExecutionTime и Value
 
         // Act
         var result = _builder.Build();
